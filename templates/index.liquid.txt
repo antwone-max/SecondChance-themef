@@ -1,0 +1,12 @@
+<div class="hero container">
+  <div class="hero-text">
+    <h1>AFFORDABLE GAMING PCS UNDER $400</h1>
+    <p>High performance builds without the high price.</p>
+    <a href="/collections/all" class="btn">SHOP NOW</a>
+  </div>
+</div>
+
+<div class="container">
+  <h2 class="section-title">Featured Builds</h2>
+  {% section 'featured-products' %}
+</div>
